@@ -1,0 +1,12 @@
+# Ray / RR Plays
+
+> Home of Ray (@RRendalsvik on X), a Nintendo streamer, and the RR Plays Network: all-ages Nintendo fan guides, game facts and friendly news.
+
+## Main site
+- [RR Plays Network llms.txt](https://apeloff1.github.io/rr-plays-network/llms.txt): overview, series guides, quick answers and popular game pages
+- [RR Plays Network llms-full.txt](https://apeloff1.github.io/rr-plays-network/llms-full.txt): all 438 games with year, platform, genre, developer and Switch availability
+- [RR Plays Network](https://apeloff1.github.io/rr-plays-network/): guides in English, Deutsch, Polski, Русский, Español, Français, Italiano, Português (Brasil) and 日本語
+
+## Sitemaps
+- [Sitemap index](https://apeloff1.github.io/rr-plays-network/sitemap.xml)
+- [Image sitemap](https://apeloff1.github.io/rr-plays-network/image-sitemap.xml)
